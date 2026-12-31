@@ -11,6 +11,7 @@ public class BasementDoor : MonoBehaviour
 
     private Animator doorAnimator;
     private bool doorOpened = false;
+    public bool IsOpen => doorOpened;
 
     void Start()
     {
